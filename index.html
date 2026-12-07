@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yesa Bakhti Suryana | Portfolio</title>
+  <meta name="description" content="Portofolio Yesa Bakhti Suryana, Mahasiswa Sistem Informasi dan Junior Frontend Developer.">
+  <!-- Bootstrap 5, Bootstrap Icons, dan font Poppins (via CDN, butuh internet) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR (sticky) -->
+<nav id="mainNav" class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home">Yesa Bakhti Suryana<span>.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Buka menu">
+      <i class="bi bi-list"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main>
+<!-- HOME -->
+<section id="home" class="hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7 hero-text order-2 order-lg-1">
+        
+        <h1>Hallo Saya<br><span class="grad">Yesa Bakhti Suryana</span></h1>
+        <p class="lead-text">Mahasiswa Sistem Informasi di Universitas Pamulang yang tertarik pada pengembangan website, desain antarmuka, dan teknologi yang membuat hidup lebih mudah.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="#projects" class="btn btn-main">View My Projects</a>
+          <a href="#contact" class="btn btn-outline-main">Contact Me</a>
+        </div>
+      </div>
+      <div class="col-lg-5 text-center order-1 order-lg-2 hero-photo">
+        <!-- Ganti dengan foto sendiri: assets/images/profile.jpg -->
+        <div class="profile-frame">
+          <i class="bi bi-person-fill placeholder-icon"></i>
+          <img src="Foto.jpg" alt="Foto profil Yesa Bakhti Suryana" onerror="this.remove()">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-md-4 text-center reveal">
+        <div class="profile-frame small-frame">
+          <i class="bi bi-person-fill placeholder-icon"></i>
+          <img src="foto2.jpg" alt="Foto Yesa" onerror="this.remove()">
+        </div>
+      </div>
+      <div class="col-md-8 reveal">
+        <h2 class="section-title">About Me</h2>
+        <p>Saya <strong>Yesa Bakhti Suryana</strong>, mahasiswa jurusan <strong>Sistem Informasi</strong> di <strong>Universitas Pamulang</strong>. Saya tertarik pada teknologi informasi,yang tertarik pada pengembangan website, khususnya sisi frontend. Saya membangun halaman dari dasar dengan HTML untuk struktur dan CSS untuk tampilan, sehingga website terlihat rapi dan nyaman dibuka di laptop maupun HP.</p>
+        <p>Bidang yang saya dalami adalah Web Development, Frontend Development,Dan UI/UX Design. Saya senang membuat tampilan yang mudah dipakai dan nyaman dilihat di berbagai ukuran layar,Dengan JavaScript, saya menambahkan interaksi seperti menu navigasi, validasi form, dan animasi sederhana. Saya juga mempelajari UI/UX Design agar website tidak hanya menarik, tetapi mudah digunakan. Untuk mengelola versi kode dan menyimpan proyek, saya memakai Git & GitHub.</p>
+        <p>Tujuan saya adalah terus belajar lewat proyek nyata, memperdalam JavaScript dan desain antarmuka, lalu berkarier sebagai frontend developer yang menghasilkan produk digital yang bermanfaat.</p>
+        <ul class="info-list">
+          <li><i class="bi bi-person"></i> Yesa Bakhti Suryana</li>
+          <li><i class="bi bi-mortarboard"></i> Mahasiswa, Sistem Informasi</li>
+          <li><i class="bi bi-building"></i> Universitas Pamulang</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS: data-level = persentase bar, dianimasikan oleh script.js -->
+<section id="skills" class="alt">
+  <div class="container">
+    <h2 class="section-title reveal">Skills</h2>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3 reveal"><div class="skill-card" data-level="85"><div class="skill-head"><i class="bi bi-filetype-html"></i><span>HTML</span><b>85%</b></div><div class="progress"><div class="progress-bar"></div></div></div></div>
+      <div class="col-md-6 col-lg-3 reveal"><div class="skill-card" data-level="80"><div class="skill-head"><i class="bi bi-filetype-css"></i><span>CSS</span><b>80%</b></div><div class="progress"><div class="progress-bar"></div></div></div></div>
+      <div class="col-md-6 col-lg-3 reveal"><div class="skill-card" data-level="70"><div class="skill-head"><i class="bi bi-filetype-js"></i><span>JavaScript</span><b>70%</b></div><div class="progress"><div class="progress-bar"></div></div></div></div>
+      <div class="col-md-6 col-lg-3 reveal"><div class="skill-card" data-level="70"><div class="skill-head"><i class="bi bi-vector-pen"></i><span>UI/UX Design</span><b>70%</b></div><div class="progress"><div class="progress-bar"></div></div></div></div>
+      <div class="col-md-6 col-lg-3 reveal"><div class="skill-card" data-level="65"><div class="skill-head"><i class="bi bi-github"></i><span>Git &amp; GitHub</span><b>65%</b></div><div class="progress"><div class="progress-bar"></div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS: gambar di assets/images/project-1.jpg dst. Isi href dengan link proyek asli -->
+<section id="projects">
+  <div class="container">
+    <h2 class="section-title reveal">Projects</h2>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4 reveal"><article class="project-card">
+        <div class="thumb t1"><i class="bi bi-book"></i><img src="Project1.jpg" alt="Thumbnail Website Perpustakaan Digital" onerror="this.remove()"></div>
+        <div class="p-4"><h3>Website Perpustakaan Digital</h3><p>Website untuk menampilkan koleksi buku digital.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>Bootstrap</span></div><a href="#" class="btn btn-outline-main btn-sm">View Project</a></div></article></div>
+      <div class="col-md-6 col-lg-4 reveal"><article class="project-card">
+        <div class="thumb t2"><i class="bi bi-person-badge"></i><img src="Project2.jpg" alt="Thumbnail Personal Portfolio Website" onerror="this.remove()"></div>
+        <div class="p-4"><h3>Personal Portfolio Website</h3><p>Website untuk memperkenalkan profil dan kemampuan pribadi.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="#" class="btn btn-outline-main btn-sm">View Project</a></div></article></div>
+      <div class="col-md-6 col-lg-4 reveal"><article class="project-card">
+        <div class="thumb t3"><i class="bi bi-calendar-event"></i><img src="Project3.jpg" alt="Thumbnail Aplikasi Event Kampus" onerror="this.remove()"></div>
+        <div class="p-4"><h3>Aplikasi Event Kampus</h3><p>Aplikasi informasi dan pendaftaran event kampus.</p>
+        <div class="tags"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div><a href="#" class="btn btn-outline-main btn-sm">View Project</a></div></article></div>
+      <div class="col-md-6 col-lg-4 reveal"><article class="project-card">
+        <div class="thumb t4"><i class="bi bi-cart-check"></i><img src="Project4.jpg" alt="Thumbnail Sistem Informasi Penjualan" onerror="this.remove()"></div>
+        <div class="p-4"><h3>Sistem Informasi Penjualan</h3><p>Website untuk mengelola data produk dan transaksi penjualan.</p>
+        <div class="tags"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div><a href="#" class="btn btn-outline-main btn-sm">View Project</a></div></article></div>
+      <div class="col-md-6 col-lg-4 reveal"><article class="project-card">
+        <div class="thumb t5"><i class="bi bi-calendar-week"></i><img src="Project5.jpg" alt="Thumbnail Website Jadwal Perkuliahan" onerror="this.remove()"></div>
+        <div class="p-4"><h3>Website Jadwal Perkuliahan</h3><p>Website untuk menampilkan jadwal kuliah mahasiswa.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="#" class="btn btn-outline-main btn-sm">View Project</a></div></article></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT: ganti semua placeholder dengan data asli -->
+<section id="contact" class="alt">
+  <div class="container">
+    <h2 class="section-title reveal">Contact</h2>
+    <div class="row g-5">
+      <div class="col-lg-5 reveal">
+        <p>Punya pertanyaan atau ingin berdiskusi tentang proyek? Hubungi saya lewat kontak di bawah atau isi form.</p>
+        <ul class="contact-list">
+          <!-- GANTI link berikut dengan data asli kamu -->
+          <li><a class="contact-item" href="mailto:yesa5455@gmail.com"><i class="bi bi-envelope"></i><span>yesa5455@gmail.com</span></a></li>
+          <li><a class="contact-item" href="https://wa.me/6289528847057" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i><span>+62 895-2884-7057</span></a></li>
+          <li><a class="contact-item" href="https://https://maps.app.goo.gl/JAnDC5p66BqucKRs9?g_st=aw" target="_blank" rel="noopener noreferrer"><i class="bi bi-geo-alt"></i><span>Pagelaran,kec.pagelaran,Kabupaten Pandeglang</span></a></li>
+          <li><a class="contact-item" href="https://github.com/Yesakicau13" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i><span>github.com/YesaKicau13</span></a></li>
+          <li><a class="contact-item" href="https://www.instagram.com/yesabakhti_13?bqrl=aTBqOWdydjRwcTRl" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram"></i><span>@yesabakhti_13</span></a></li>
+        </ul>
+      </div>
+      <div class="col-lg-7 reveal">
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6"><label for="name" class="form-label">Nama</label><input type="text" id="name" class="form-control" placeholder="Nama lengkap"><div class="invalid-feedback"></div></div>
+            <div class="col-md-6"><label for="email" class="form-label">Email</label><input type="email" id="email" class="form-control" placeholder="nama@email.com"><div class="invalid-feedback"></div></div>
+            <div class="col-12"><label for="subject" class="form-label">Subjek</label><input type="text" id="subject" class="form-control" placeholder="Judul pesan"><div class="invalid-feedback"></div></div>
+            <div class="col-12"><label for="message" class="form-label">Pesan</label><textarea id="message" rows="5" class="form-control" placeholder="Tulis pesan Anda"></textarea><div class="invalid-feedback"></div></div>
+            <div class="col-12"><button type="submit" class="btn btn-main">Send Message</button></div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container text-center">
+    <h3>Yesa Bakhti Suryana</h3>
+    <div class="social">
+      <a href="https://github.com/Yesakicau13" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+      <a href="https://instagram.com/yesabakhti_13" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+      <a href="https://wa.me/6289528847057" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+      <a href="mailto:yesa5455@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+    </div>
+    <p class="mb-1">&copy; 2026 Yesa Bakhti Suryana. All rights reserved.</p>
+    <p class="mb-0">Designed &amp; Developed by Yesa</p>
+  </div>
+</footer>
+
+<button id="backToTop" aria-label="Kembali ke atas"><i class="bi bi-arrow-up"></i></button>
+
+<!-- Toast notifikasi -->
+<div class="toast-container position-fixed bottom-0 start-50 translate-middle-x p-3">
+  <div id="appToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true"><div class="toast-body" id="toastMsg"></div></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
